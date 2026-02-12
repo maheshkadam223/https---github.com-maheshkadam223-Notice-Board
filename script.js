@@ -23,7 +23,7 @@ function register() {
   localStorage.setItem("users", JSON.stringify(users));
 
   alert("Registration Successful");
-  location.href = "login.html";
+  location.href = "index.html";
 }
 
 /* ===== LOGIN ===== */
@@ -50,7 +50,7 @@ function login() {
   let page = location.pathname;
 
   if (!user && (page.includes("admin") || page.includes("user"))) {
-    location.href = "login.html";
+    location.href = "index.html";
   }
 
   if (user && user.role !== "admin" && page.includes("admin")) {
@@ -62,7 +62,7 @@ function login() {
 /* ===== LOGOUT ===== */
 function logout() {
   localStorage.removeItem("loggedUser");
-  location.href = "login.html";
+  location.href = "index.html";
 }
 
 /* ===== SAVE ===== */
