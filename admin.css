@@ -1,0 +1,70 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #1f4037, #99f2c8);
+  min-height: 100vh;
+  padding: 30px;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.container {
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 650px;
+  margin: 20px auto;
+  animation: fadeUp 0.8s ease;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  background: linear-gradient(45deg, #11998e, #38ef7d);
+  color: white;
+  padding: 12px;
+  border-radius: 12px;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+button:hover {
+  transform: translateY(-4px);
+}
+
+.notice {
+  background: #fff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.notice:hover {
+  transform: scale(1.04);
+}
+
+.delete-btn {
+  float: right;
+  background: crimson;
+  border-radius: 6px;
+  padding: 6px 10px;
+  width: auto;
+}
+
+@keyframes fadeUp {
+  from {opacity:0; transform:translateY(30px);}
+  to {opacity:1; transform:translateY(0);}
+}

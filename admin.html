@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<h1>Admin Notice Panel</h1>
+
+<div class="container">
+  <input id="title" placeholder="Notice Title">
+  <textarea id="message" placeholder="Notice Description"></textarea>
+
+  <select id="category">
+    <option>General</option>
+    <option>Exam</option>
+    <option>Event</option>
+    <option>Holiday</option>
+  </select>
+
+  <button id="addBtn" onclick="addNotice()">Add Notice</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+  <h2>All Notices</h2>
+  <div id="noticeList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
