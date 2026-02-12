@@ -52,6 +52,16 @@ button:hover {
   transform: translateY(-4px);
 }
 
+.Register{
+  text-align: center;
+  margin-top: 15px;
+}
+.Register a{
+  color: #2049a0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
 @keyframes fadeIn {
   from {opacity:0;}
   to {opacity:1;}

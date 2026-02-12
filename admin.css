@@ -31,8 +31,9 @@ input, textarea, select {
 
 button {
   background: linear-gradient(45deg, #11998e, #38ef7d);
-  color: white;
+  color: rgb(45, 4, 4);
   padding: 12px;
+  margin-top: 11px;
   border-radius: 12px;
   width: 100%;
   border: none;

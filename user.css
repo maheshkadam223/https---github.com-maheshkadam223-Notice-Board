@@ -19,6 +19,20 @@ h1 {
   margin: auto;
   border-radius: 16px;
 }
+.logOut {
+  background: linear-gradient(45deg, #164ba9, #38ef7d);
+  color: rgb(45, 4, 4);
+  padding: 12px;
+  margin-top: 11px;
+  border-radius: 12px;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  text-align: center;
+  
+}
+ 
 
 .notice {
   background: #fff;
